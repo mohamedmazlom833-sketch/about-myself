@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Lotfy — 15-Year-Old Developer from Egypt</title>
+  <meta name="description" content="The personal website of Mohamed Lotfy, a 15-year-old developer from Egypt who started coding at 12 and is working toward becoming a senior software engineer." data-i18n-attr="content:meta.description">
+  <meta name="theme-color" content="#0C0F0E">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohamed Lotfy — 15-Year-Old Developer from Egypt" data-i18n-attr="content:meta.ogTitle">
+  <meta property="og:description" content="Started coding at 12. Fluent in Arabic and English. Working toward becoming a senior software engineer." data-i18n-attr="content:meta.ogDescription">
+  <meta property="og:image" content="me1.png">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230C0F0E'/><text x='32' y='43' font-family='monospace' font-size='26' font-weight='700' fill='%23C4FE4C' text-anchor='middle'>ML</text></svg>">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B4F600',
+        'dark-primary': '#C4FE4C',
+        'dark-on-primary': '#445F00',
+        'dark-primary-container': '#8FC402',
+        'dark-secondary': '#E4EA5B',
+        'dark-on-secondary': '#525500',
+        'dark-tertiary': '#FFF2A3',
+        'dark-error': '#FF7351',
+        'dark-background': '#0C0F0E',
+        'dark-on-background': '#FBFDFA',
+        'dark-surface': '#0C0F0E',
+        'dark-surface-dim': '#0C0F0E',
+        'dark-surface-bright': '#282D2C',
+        'dark-surface-container-lowest': '#000000',
+        'dark-surface-container-low': '#111413',
+        'dark-surface-container': '#171A19',
+        'dark-surface-container-high': '#1C201F',
+        'dark-surface-container-highest': '#222725',
+        'dark-on-surface': '#FBFDFA',
+        'dark-surface-variant': '#222725',
+        'dark-on-surface-variant': '#A9ABAA',
+        'dark-outline': '#737674',
+        'dark-outline-variant': '#464847',
+        'dark-inverse-surface': '#F8FAF7',
+        'dark-inverse-on-surface': '#535654',
+      },
+      borderRadius: { 'sm': '4px', 'DEFAULT': '8px', 'md': '12px', 'lg': '16px', 'xl': '24px', 'full': '9999px' },
+      spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px', 'section': '64px', 'page-margin': '32px' },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Ubuntu"', 'sans-serif'],
+        'label': ['"Ubuntu"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+        'arabic': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-1px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '400' }],
+      },
+      transitionDuration: { 'state-change': '120ms', 'surface-enter': '240ms', 'surface-exit': '150ms' },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Space+Mono:wght@400;700&amp;family=Ubuntu:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; }
+    html { scroll-behavior: smooth; }
+    body { text-rendering: optimizeLegibility; }
+    section[id] { scroll-margin-top: 96px; }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .volt-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(70, 72, 71, 0.16) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(70, 72, 71, 0.16) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    .hero-glow {
+      background: radial-gradient(ellipse 55% 48% at 72% 22%, rgba(196, 254, 76, 0.10), transparent 70%);
+    }
+    html[dir="rtl"] .hero-glow {
+      background: radial-gradient(ellipse 55% 48% at 28% 22%, rgba(196, 254, 76, 0.10), transparent 70%);
+    }
+
+    .timeline { position: relative; }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 1px;
+      background: rgba(70, 72, 71, 0.75);
+    }
+    .timeline-item { position: relative; padding-inline-start: 40px; }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      top: 6px;
+      width: 15px;
+      height: 15px;
+      border-radius: 9999px;
+      border: 1px solid #C4FE4C;
+      background: #0C0F0E;
+    }
+    .timeline-item.is-current::before {
+      background: #C4FE4C;
+      box-shadow: 0 0 0 4px rgba(196, 254, 76, 0.12);
+    }
+
+    .quote-rule { border-inline-start: 2px solid #C4FE4C; padding-inline-start: 24px; }
+
+    .lang-btn {
+      min-width: 42px;
+      min-height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-family: "Ubuntu", sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.25px;
+      color: #A9ABAA;
+      transition: background-color 120ms ease-out, color 120ms ease-out;
+    }
+    .lang-btn:hover { color: #FBFDFA; }
+    .lang-btn.is-active { background: #C4FE4C; color: #445F00; }
+    html[lang="ar"] .lang-btn { font-family: "IBM Plex Sans Arabic", sans-serif; }
+
+    [data-nav-link] { transition: color 120ms ease-out; }
+    [data-nav-link][aria-current="location"] { color: #C4FE4C; }
+
+    .will-reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 240ms cubic-bezier(0.2, 0, 0, 1), transform 240ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .will-reveal.is-visible { opacity: 1; transform: none; }
+
+    html[lang="ar"] body,
+    html[lang="ar"] .font-body,
+    html[lang="ar"] .font-label {
+      font-family: "IBM Plex Sans Arabic", "Ubuntu", sans-serif;
+    }
+    html[lang="ar"] .font-display,
+    html[lang="ar"] .font-headline,
+    html[lang="ar"] .font-title {
+      font-family: "IBM Plex Sans Arabic", "Space Grotesk", sans-serif;
+      letter-spacing: 0;
+    }
+    html[lang="ar"] .font-mono {
+      font-family: "IBM Plex Sans Arabic", "Space Mono", monospace;
+      letter-spacing: 0;
+    }
+    html[lang="ar"] .tracking-wider { letter-spacing: 0; }
+    html[lang="ar"] .eyebrow { letter-spacing: 0; }
+    html[dir="rtl"] .dir-flip { transform: scaleX(-1); }
+    html[lang="ar"] .hero-title {
+      font-size: clamp(30px, 4.6vw, 48px);
+      line-height: 1.32;
+    }
+    html[lang="ar"] .section-title { line-height: 1.4; }
+    html[lang="ar"] .goal-title { line-height: 1.35; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .will-reveal { opacity: 1; transform: none; transition: none; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+
+    @media print {
+      .will-reveal { opacity: 1; transform: none; }
+      header { position: static; }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:start-3 focus:z-50 focus:rounded-full focus:bg-dark-primary focus:px-5 focus:py-2 focus:font-label focus:text-label-lg focus:text-dark-on-primary" data-i18n="nav.skip">Skip to content</a>
+
+  <div id="top" class="min-h-screen volt-grid-bg flex flex-col">
+
+    <!-- Top navigation -->
+    <header class="sticky top-0 z-40 w-full border-b border-dark-outline-variant/40 bg-dark-surface/90 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-5 md:px-page-margin h-20 flex items-center justify-between gap-4">
+        <a href="#top" class="inline-flex items-center min-h-[44px] font-display text-title-lg font-bold tracking-tight text-dark-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm">
+          ML<span class="text-dark-primary">.</span>
+          <span class="sr-only" data-i18n="nav.logo">Mohamed Lotfy — home</span>
+        </a>
+
+        <nav aria-label="Primary navigation" data-i18n-attr="aria-label:nav.aria" class="hidden lg:flex items-center gap-8">
+          <a href="#home" data-nav-link aria-current="location" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm" data-i18n="nav.home">Home</a>
+          <a href="#about" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm" data-i18n="nav.about">About</a>
+          <a href="#skills" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm" data-i18n="nav.skills">Skills</a>
+          <a href="#journey" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm" data-i18n="nav.journey">Journey</a>
+          <a href="#goals" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm" data-i18n="nav.goals">Goals</a>
+          <a href="#contact" data-nav-link class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary rounded-sm" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <div class="inline-flex items-center rounded-full border border-dark-outline-variant bg-dark-surface-container p-1" role="group" aria-label="Choose language" data-i18n-attr="aria-label:nav.langGroup">
+            <button type="button" data-lang-btn="en" class="lang-btn is-active" aria-pressed="true" aria-label="English">EN</button>
+            <button type="button" data-lang-btn="ar" class="lang-btn" aria-pressed="false" aria-label="العربية">عربي</button>
+          </div>
+
+          <a href="#contact" class="hidden sm:inline-flex items-center justify-center min-h-[40px] px-5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark-surface" data-i18n="nav.cta">Say hello</a>
+
+          <button type="button" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-dark-outline-variant text-dark-on-surface hover:text-dark-primary hover:border-dark-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-[22px]" id="menuIcon" aria-hidden="true">menu</span>
+            <span class="sr-only" id="menuLabel" data-i18n="nav.menuOpen">Open menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileMenu" class="hidden lg:hidden border-t border-dark-outline-variant/40 bg-dark-surface-container-low">
+        <nav class="max-w-6xl mx-auto px-5 md:px-page-margin py-5 flex flex-col" aria-label="Mobile navigation" data-i18n-attr="aria-label:nav.mobileAria">
+          <a href="#home" class="py-3 border-b border-dark-outline-variant/30 font-title text-title-lg text-dark-on-surface hover:text-dark-primary transition-colors" data-i18n="nav.home">Home</a>
+          <a href="#about" class="py-3 border-b border-dark-outline-variant/30 font-title text-title-lg text-dark-on-surface hover:text-dark-primary transition-colors" data-i18n="nav.about">About</a>
+          <a href="#skills" class="py-3 border-b border-dark-outline-variant/30 font-title text-title-lg text-dark-on-surface hover:text-dark-primary transition-colors" data-i18n="nav.skills">Skills</a>
+          <a href="#journey" class="py-3 border-b border-dark-outline-variant/30 font-title text-title-lg text-dark-on-surface hover:text-dark-primary transition-colors" data-i18n="nav.journey">Journey</a>
+          <a href="#goals" class="py-3 border-b border-dark-outline-variant/30 font-title text-title-lg text-dark-on-surface hover:text-dark-primary transition-colors" data-i18n="nav.goals">Goals</a>
+          <a href="#contact" class="py-3 border-b border-dark-outline-variant/30 font-title text-title-lg text-dark-on-surface hover:text-dark-primary transition-colors" data-i18n="nav.contact">Contact</a>
+          <a href="#contact" class="mt-5 inline-flex items-center justify-center min-h-[44px] px-6 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg" data-i18n="nav.cta">Say hello</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="flex-1">
+
+      <!-- Hero -->
+      <section id="home" class="relative overflow-hidden">
+        <div class="hero-glow absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+
+        <div class="relative max-w-6xl mx-auto px-5 md:px-page-margin pt-12 md:pt-20 pb-10 md:pb-14">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-gutter-xl items-center">
+
+            <div class="lg:col-span-7 flex flex-col items-start gap-6 reveal">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-dark-primary" role="status" aria-hidden="true"></span>
+                <span class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-on-surface-variant" data-i18n="hero.eyebrow">Student developer · Egypt</span>
+              </div>
+
+              <h1 class="hero-title font-display text-display-lg-mobile sm:text-[40px] sm:leading-[1.08] lg:text-display-lg text-dark-on-surface text-balance" data-i18n-html data-i18n="hero.title">
+                Hi, I&#39;m <span class="text-dark-primary">Mohamed</span> — a 15-year-old developer <span class="text-dark-on-surface-variant">from Egypt.</span>
+              </h1>
+
+              <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-i18n="hero.sub">
+                I started programming at 12 and haven&#39;t stopped learning since. I speak Arabic and English, and I&#39;m working toward becoming a senior software engineer.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3 pt-1">
+                <a href="#about" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-2.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark-surface">
+                  <span data-i18n="hero.ctaStory">Read my story</span>
+                  <span class="material-symbols-outlined text-[18px] dir-flip" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a href="#goals" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-2.5 rounded-full bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-dark-primary hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                  <span data-i18n="hero.ctaGoal">See my goal</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 reveal" style="transition-delay: 80ms">
+              <div class="group relative max-w-[420px] mx-auto lg:mx-0 lg:max-w-none">
+                <div class="relative overflow-hidden rounded-xl border border-dark-outline-variant bg-dark-surface-container">
+                  <img src="me1.png" alt="Mohamed Lotfy in a gym mirror selfie" data-i18n-attr="alt:hero.photoAlt" width="501" height="507" class="w-full aspect-[4/5] object-cover object-center transition-transform duration-surface-enter ease-surface-enter group-hover:scale-[1.03]" loading="eager" decoding="async">
+                  <div class="absolute inset-0 bg-gradient-to-t from-dark-surface via-dark-surface/25 to-transparent pointer-events-none" aria-hidden="true"></div>
+
+                  <div class="absolute top-4 start-4 inline-flex items-center gap-2 rounded-full border border-dark-outline-variant bg-dark-surface/80 backdrop-blur px-3 py-1.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-dark-primary" aria-hidden="true"></span>
+                    <span class="font-mono eyebrow text-[10px] uppercase tracking-wider text-dark-on-surface" data-i18n="hero.photoBadge">Coding since 12</span>
+                  </div>
+
+                  <div class="absolute inset-x-0 bottom-0 p-5 flex items-end justify-between gap-4">
+                    <div>
+                      <p class="font-display text-title-lg font-bold text-dark-on-surface" data-i18n="hero.photoName">Mohamed Lotfy</p>
+                      <p class="mt-1 font-mono eyebrow text-[11px] text-dark-on-surface-variant" data-i18n="hero.photoMeta">Egypt · Age 15</p>
+                    </div>
+                    <span class="grid place-items-center w-12 h-12 rounded-full bg-dark-primary text-dark-on-primary font-display text-title-lg font-bold shrink-0" dir="ltr">15</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-10 md:mt-14">
+            <div class="reveal rounded-lg border border-dark-outline-variant/60 bg-dark-surface-container-low/80 p-4 md:p-5">
+              <p class="font-mono eyebrow text-[10px] uppercase tracking-wider text-dark-on-surface-variant" data-i18n="stats.ageLabel">Age</p>
+              <p class="mt-3 font-display text-[30px] leading-none font-bold text-dark-primary tabular-nums"><span dir="ltr">15</span></p>
+              <p class="mt-2 font-body text-label-md text-dark-on-surface-variant" data-i18n="stats.ageSub">years old</p>
+            </div>
+            <div class="reveal rounded-lg border border-dark-outline-variant/60 bg-dark-surface-container-low/80 p-4 md:p-5" style="transition-delay: 60ms">
+              <p class="font-mono eyebrow text-[10px] uppercase tracking-wider text-dark-on-surface-variant" data-i18n="stats.startLabel">Started at</p>
+              <p class="mt-3 font-display text-[30px] leading-none font-bold text-dark-primary tabular-nums"><span dir="ltr">12</span></p>
+              <p class="mt-2 font-body text-label-md text-dark-on-surface-variant" data-i18n="stats.startSub">years old</p>
+            </div>
+            <div class="reveal rounded-lg border border-dark-outline-variant/60 bg-dark-surface-container-low/80 p-4 md:p-5" style="transition-delay: 120ms">
+              <p class="font-mono eyebrow text-[10px] uppercase tracking-wider text-dark-on-surface-variant" data-i18n="stats.learningLabel">Learning for</p>
+              <p class="mt-3 font-display text-[30px] leading-none font-bold text-dark-primary tabular-nums"><span dir="ltr">3+</span></p>
+              <p class="mt-2 font-body text-label-md text-dark-on-surface-variant" data-i18n="stats.learningSub">years and counting</p>
+            </div>
+            <div class="reveal rounded-lg border border-dark-outline-variant/60 bg-dark-surface-container-low/80 p-4 md:p-5" style="transition-delay: 180ms">
+              <p class="font-mono eyebrow text-[10px] uppercase tracking-wider text-dark-on-surface-variant" data-i18n="stats.langLabel">Languages</p>
+              <p class="mt-3 font-display text-[30px] leading-none font-bold text-dark-primary tabular-nums"><span dir="ltr">2</span></p>
+              <p class="mt-2 font-body text-label-md text-dark-on-surface-variant" data-i18n="stats.langSub">Arabic + English</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="max-w-6xl mx-auto px-5 md:px-page-margin py-16 md:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-gutter-xl">
+
+          <div class="lg:col-span-7 reveal">
+            <p class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-primary" data-i18n="about.eyebrow">01 — About me</p>
+            <h2 class="section-title mt-4 font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-i18n-html data-i18n="about.title">
+              Curious by nature. <span class="text-dark-on-surface-variant">Serious about the craft.</span>
+            </h2>
+
+            <div class="mt-6 flex flex-col gap-4 font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              <p data-i18n="about.p1">I&#39;m Mohamed Lotfy, a 15-year-old from Egypt. I started learning programming at 12, and what began as curiosity became the thing I want to do with my life.</p>
+              <p data-i18n="about.p2">I learn in both Arabic and English, which lets me follow documentation, tutorials, and developers from around the world. My English is strong, and I&#39;m always looking for ways to explain technical ideas more clearly.</p>
+              <p data-i18n="about.p3">This site is my corner of the internet — a place to share who I am, what I&#39;m learning, and where I&#39;m going next.</p>
+            </div>
+
+            <div class="quote-rule mt-8">
+              <p class="font-display text-headline-md text-dark-on-surface text-balance" data-i18n-html data-i18n="about.quote">I&#39;m proud of how far I&#39;ve come. <span class="text-dark-primary">Now I want to go further.</span></p>
+              <p class="mt-3 font-mono eyebrow text-mono-sm text-dark-primary" data-i18n="about.quoteBy">— Mohamed</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 reveal" style="transition-delay: 80ms">
+            <div class="rounded-xl border border-dark-outline-variant bg-dark-surface-container p-6 md:p-8">
+              <div class="flex items-center justify-between gap-4">
+                <span class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-on-surface-variant" data-i18n="about.glance">At a glance</span>
+                <span class="w-2 h-2 rounded-full bg-dark-primary" aria-hidden="true"></span>
+              </div>
+
+              <dl class="mt-6 divide-y divide-dark-outline-variant/50">
+                <div class="flex items-center justify-between gap-6 py-3">
+                  <dt class="font-body text-label-md text-dark-on-surface-variant" data-i18n="about.factLocation">Based in</dt>
+                  <dd class="font-label text-label-lg text-dark-on-surface text-end" data-i18n="about.factLocationValue">Egypt</dd>
+                </div>
+                <div class="flex items-center justify-between gap-6 py-3">
+                  <dt class="font-body text-label-md text-dark-on-surface-variant" data-i18n="about.factAge">Age</dt>
+                  <dd class="font-label text-label-lg text-dark-on-surface text-end" data-i18n="about.factAgeValue">15</dd>
+                </div>
+                <div class="flex items-center justify-between gap-6 py-3">
+                  <dt class="font-body text-label-md text-dark-on-surface-variant" data-i18n="about.factSince">Coding since</dt>
+                  <dd class="font-label text-label-lg text-dark-on-surface text-end" data-i18n="about.factSinceValue">Age 12</dd>
+                </div>
+                <div class="flex items-center justify-between gap-6 py-3">
+                  <dt class="font-body text-label-md text-dark-on-surface-variant" data-i18n="about.factLanguages">Languages</dt>
+                  <dd class="font-label text-label-lg text-dark-on-surface text-end" data-i18n="about.factLanguagesValue">Arabic · English</dd>
+                </div>
+                <div class="flex items-center justify-between gap-6 py-3">
+                  <dt class="font-body text-label-md text-dark-on-surface-variant" data-i18n="about.factGoal">Next goal</dt>
+                  <dd class="font-label text-label-lg text-dark-on-surface text-end max-w-[58%]" data-i18n="about.factGoalValue">Senior software engineer</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="border-t border-dark-outline-variant/40">
+        <div class="max-w-6xl mx-auto px-5 md:px-page-margin py-16 md:py-24">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end mb-10 md:mb-14">
+            <div class="md:col-span-7 reveal">
+              <p class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-primary" data-i18n="skills.eyebrow">02 — What I bring</p>
+              <h2 class="section-title mt-4 font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-i18n-html data-i18n="skills.title">
+                A young developer with <span class="text-dark-primary">real foundations.</span>
+              </h2>
+            </div>
+            <div class="md:col-span-5 reveal" style="transition-delay: 60ms">
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="skills.intro">
+                I&#39;m at the beginning of my journey, and I&#39;m honest about that. These are the strengths I&#39;m building every day.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-stretch">
+            <article class="reveal group h-full rounded-lg border border-dark-outline-variant bg-dark-surface-container p-6 md:p-8 flex flex-col justify-between gap-8 transition duration-state-change ease-state-change hover:-translate-y-1 hover:border-dark-primary">
+              <div>
+                <div class="flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-dark-primary tabular-nums" dir="ltr">01.</span>
+                  <span class="material-symbols-outlined text-[22px] text-dark-on-surface-variant" aria-hidden="true">code</span>
+                </div>
+                <h3 class="mt-7 font-title text-title-lg text-dark-on-surface" data-i18n="skills.card1Title">Programming fundamentals</h3>
+                <p class="mt-3 font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="skills.card1Body">
+                  Learning how software works: logic, structure, debugging, and the patience to solve one problem at a time.
+                </p>
+              </div>
+            </article>
+
+            <article class="reveal group h-full rounded-lg bg-dark-primary text-dark-on-primary p-6 md:p-8 flex flex-col justify-between gap-8 transition duration-state-change ease-state-change hover:-translate-y-1" style="transition-delay: 60ms">
+              <div>
+                <div class="flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-dark-on-primary tabular-nums" dir="ltr">02.</span>
+                  <span class="material-symbols-outlined text-[22px] text-dark-on-primary" aria-hidden="true">translate</span>
+                </div>
+                <h3 class="mt-7 font-title text-title-lg text-dark-on-primary" data-i18n="skills.card2Title">English communication</h3>
+                <p class="mt-3 font-body text-body-md text-dark-on-primary text-pretty" data-i18n="skills.card2Body">
+                  Comfortable reading, writing, and speaking in English — so I can learn from global resources and explain my work clearly.
+                </p>
+              </div>
+              <a href="#journey" class="inline-flex items-center gap-2 font-label text-label-lg text-dark-on-primary hover:underline underline-offset-4 w-fit">
+                <span data-i18n="skills.card2Link">Read my story</span>
+                <span class="material-symbols-outlined text-[18px] dir-flip" aria-hidden="true">arrow_forward</span>
+              </a>
+            </article>
+
+            <article class="reveal group h-full rounded-lg border border-dark-outline-variant bg-dark-surface-container p-6 md:p-8 flex flex-col justify-between gap-8 transition duration-state-change ease-state-change hover:-translate-y-1 hover:border-dark-primary" style="transition-delay: 120ms">
+              <div>
+                <div class="flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-dark-primary tabular-nums" dir="ltr">03.</span>
+                  <span class="material-symbols-outlined text-[22px] text-dark-on-surface-variant" aria-hidden="true">trending_up</span>
+                </div>
+                <h3 class="mt-7 font-title text-title-lg text-dark-on-surface" data-i18n="skills.card3Title">Growth mindset</h3>
+                <p class="mt-3 font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="skills.card3Body">
+                  Every bug is feedback. I ask questions, compare solutions, and try to write better code than I did yesterday.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Journey -->
+      <section id="journey" class="border-t border-dark-outline-variant/40">
+        <div class="max-w-6xl mx-auto px-5 md:px-page-margin py-16 md:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-gutter-xl">
+
+            <div class="lg:col-span-4 reveal">
+              <p class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-primary" data-i18n="journey.eyebrow">03 — My journey</p>
+              <h2 class="section-title mt-4 font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-i18n-html data-i18n="journey.title">
+                From my first line at 12, <span class="text-dark-on-surface-variant">to thinking like an engineer.</span>
+              </h2>
+              <p class="mt-4 font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="journey.intro">
+                A short timeline of how I got here — and what I&#39;m working on next.
+              </p>
+            </div>
+
+            <div class="lg:col-span-8">
+              <ol class="timeline flex flex-col gap-8">
+                <li class="timeline-item reveal">
+                  <div class="flex flex-wrap items-center gap-2 mb-2">
+                    <span class="font-mono text-mono-sm text-dark-primary tabular-nums" dir="ltr">2023</span>
+                    <span class="text-dark-outline-variant" aria-hidden="true">/</span>
+                    <span class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-on-surface-variant" data-i18n="journey.2023Age">Age 12</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-on-surface" data-i18n="journey.2023Title">The beginning</h3>
+                  <p class="mt-2 font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose" data-i18n="journey.2023Body">
+                    Started learning programming. First experiments, first bugs, first small wins.
+                  </p>
+                </li>
+
+                <li class="timeline-item reveal" style="transition-delay: 60ms">
+                  <div class="flex flex-wrap items-center gap-2 mb-2">
+                    <span class="font-mono text-mono-sm text-dark-primary tabular-nums" dir="ltr">2024</span>
+                    <span class="text-dark-outline-variant" aria-hidden="true">/</span>
+                    <span class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-on-surface-variant" data-i18n="journey.2024Age">Age 13</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-on-surface" data-i18n="journey.2024Title">Building the habit</h3>
+                  <p class="mt-2 font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose" data-i18n="journey.2024Body">
+                    Kept learning consistently and got better at breaking big problems into small steps.
+                  </p>
+                </li>
+
+                <li class="timeline-item reveal" style="transition-delay: 120ms">
+                  <div class="flex flex-wrap items-center gap-2 mb-2">
+                    <span class="font-mono text-mono-sm text-dark-primary tabular-nums" dir="ltr">2025</span>
+                    <span class="text-dark-outline-variant" aria-hidden="true">/</span>
+                    <span class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-on-surface-variant" data-i18n="journey.2025Age">Age 14</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-on-surface" data-i18n="journey.2025Title">Going deeper</h3>
+                  <p class="mt-2 font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose" data-i18n="journey.2025Body">
+                    Focused on cleaner code and understanding the “why” behind each solution, not just the “how”.
+                  </p>
+                </li>
+
+                <li class="timeline-item is-current reveal" style="transition-delay: 180ms">
+                  <div class="flex flex-wrap items-center gap-2 mb-2">
+                    <span class="font-mono text-mono-sm text-dark-primary tabular-nums" dir="ltr">2026</span>
+                    <span class="text-dark-outline-variant" aria-hidden="true">/</span>
+                    <span class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-on-surface-variant" data-i18n="journey.2026Age">Age 15</span>
+                    <span class="inline-flex items-center rounded-full bg-dark-primary px-2 py-0.5 font-mono eyebrow text-[10px] uppercase tracking-wider text-dark-on-primary" data-i18n="journey.now">Now</span>
+                  </div>
+                  <h3 class="font-title text-title-lg text-dark-on-surface" data-i18n="journey.2026Title">Still climbing</h3>
+                  <p class="mt-2 font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose" data-i18n="journey.2026Body">
+                    Launched this bilingual site to share my story and set a higher bar for what comes next.
+                  </p>
+                </li>
+              </ol>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Goals -->
+      <section id="goals" class="border-t border-dark-outline-variant/40">
+        <div class="max-w-6xl mx-auto px-5 md:px-page-margin py-16 md:py-24">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-end mb-10 md:mb-14">
+            <div class="md:col-span-7 reveal">
+              <p class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-primary" data-i18n="goals.eyebrow">04 — The road ahead</p>
+              <h2 class="section-title mt-4 font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-i18n-html data-i18n="goals.title">
+                My goal is simple to say, <span class="text-dark-primary">and worth the work.</span>
+              </h2>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+            <article class="lg:col-span-5 relative overflow-hidden rounded-xl bg-dark-primary text-dark-on-primary p-6 md:p-8 flex flex-col justify-between gap-10 min-h-[320px] reveal">
+              <div class="absolute -top-12 -right-12 w-44 h-44 rounded-full border border-dark-on-primary/20" aria-hidden="true"></div>
+              <div class="relative flex items-center justify-between gap-4">
+                <span class="font-mono eyebrow text-mono-sm uppercase tracking-wider" data-i18n="goals.featureLabel">Long-term goal</span>
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">north_east</span>
+              </div>
+              <div class="relative">
+                <h3 class="goal-title font-display text-[30px] md:text-[36px] leading-[1.1] tracking-tight text-balance" data-i18n="goals.featureTitle">Senior software engineer</h3>
+                <p class="mt-4 font-body text-body-md text-dark-on-primary text-pretty max-w-md" data-i18n="goals.featureBody">
+                  Not a title I expect overnight — a direction I&#39;m committed to. I want to build useful software, understand systems deeply, and keep growing with the industry.
+                </p>
+              </div>
+              <p class="relative font-mono eyebrow text-[10px] uppercase tracking-wider text-dark-on-primary" data-i18n="goals.featureBadge">The next chapter</p>
+            </article>
+
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <article class="reveal flex-1 rounded-lg border border-dark-outline-variant bg-dark-surface-container p-5 md:p-6 flex items-start gap-4 transition duration-state-change ease-state-change hover:border-dark-primary">
+                <span class="shrink-0 grid place-items-center w-10 h-10 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-i18n="goals.card1Title">Keep learning</h3>
+                  <p class="mt-1 font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="goals.card1Body">Stay curious about fundamentals, new tools, and real projects.</p>
+                </div>
+              </article>
+
+              <article class="reveal flex-1 rounded-lg border border-dark-outline-variant bg-dark-surface-container p-5 md:p-6 flex items-start gap-4 transition duration-state-change ease-state-change hover:border-dark-primary" style="transition-delay: 60ms">
+                <span class="shrink-0 grid place-items-center w-10 h-10 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">public</span>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-i18n="goals.card2Title">Think globally</h3>
+                  <p class="mt-1 font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="goals.card2Body">Use Arabic and English to work with people anywhere.</p>
+                </div>
+              </article>
+
+              <article class="reveal flex-1 rounded-lg border border-dark-outline-variant bg-dark-surface-container p-5 md:p-6 flex items-start gap-4 transition duration-state-change ease-state-change hover:border-dark-primary" style="transition-delay: 120ms">
+                <span class="shrink-0 grid place-items-center w-10 h-10 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">self_improvement</span>
+                </span>
+                <div class="min-w-0">
+                  <h3 class="font-title text-title-md text-dark-on-surface" data-i18n="goals.card3Title">Stay humble</h3>
+                  <p class="mt-1 font-body text-body-md text-dark-on-surface-variant text-pretty" data-i18n="goals.card3Body">Be proud of today, and never finished improving.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="border-t border-dark-outline-variant/40">
+        <div class="max-w-6xl mx-auto px-5 md:px-page-margin py-16 md:py-24">
+          <div class="relative overflow-hidden rounded-xl border border-dark-outline-variant bg-dark-surface-container p-6 md:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center reveal">
+            <div class="absolute -top-24 -end-24 w-64 h-64 rounded-full bg-dark-primary/5 blur-2xl pointer-events-none" aria-hidden="true"></div>
+
+            <div class="lg:col-span-7 relative">
+              <p class="font-mono eyebrow text-mono-sm uppercase tracking-wider text-dark-primary" data-i18n="contact.eyebrow">05 — Contact</p>
+              <h2 class="section-title mt-4 font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-i18n-html data-i18n="contact.title">
+                Want to say hello, share advice, <span class="text-dark-primary">or build something together?</span>
+              </h2>
+              <p class="mt-4 font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose" data-i18n="contact.body">
+                I&#39;m always happy to meet other developers, students, and mentors. Send a message in Arabic or English — I&#39;d love to hear from you.
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 relative flex flex-col gap-3">
+              <!-- Replace hello@mohamedlotfy.dev with your real email address -->
+              <a href="mailto:hello@mohamedlotfy.dev" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-2.5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary focus-visible:ring-offset-2 focus-visible:ring-offset-dark-surface">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+                <span data-i18n="contact.emailBtn">Send me an email</span>
+              </a>
+              <a href="#top" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-6 py-2.5 rounded-full bg-dark-surface-container-low text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:border-dark-primary hover:text-dark-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                <span data-i18n="contact.topBtn">Back to top</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_upward</span>
+              </a>
+              <p class="mt-1 font-mono eyebrow text-[10px] text-dark-on-surface-variant text-center" data-i18n="contact.note">Based in Egypt · Open to learning and collaboration</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="w-full border-t border-dark-outline-variant/40 bg-dark-surface-container-low">
+      <div class="max-w-6xl mx-auto px-5 md:px-page-margin py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="font-mono eyebrow text-mono-sm text-dark-on-surface-variant text-center sm:text-start" data-i18n="footer.copy">© 2026 Mohamed Lotfy · Student developer from Egypt</p>
+        <div class="flex items-center gap-6">
+          <a href="mailto:hello@mohamedlotfy.dev" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change" data-i18n="footer.email">Email</a>
+          <a href="#top" class="font-label text-label-md text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change" data-i18n="footer.top">Back to top</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+<script>
+  (function () {
+    "use strict";
+
+    const I18N = {
+      en: {
+        "meta.title": "Mohamed Lotfy — 15-Year-Old Developer from Egypt",
+        "meta.description": "The personal website of Mohamed Lotfy, a 15-year-old developer from Egypt who started coding at 12 and is working toward becoming a senior software engineer.",
+        "meta.ogTitle": "Mohamed Lotfy — 15-Year-Old Developer from Egypt",
+        "meta.ogDescription": "Started coding at 12. Fluent in Arabic and English. Working toward becoming a senior software engineer.",
+
+        "nav.skip": "Skip to content",
+        "nav.aria": "Primary navigation",
+        "nav.mobileAria": "Mobile navigation",
+        "nav.logo": "Mohamed Lotfy — home",
+        "nav.home": "Home",
+        "nav.about": "About",
+        "nav.skills": "Skills",
+        "nav.journey": "Journey",
+        "nav.goals": "Goals",
+        "nav.contact": "Contact",
+        "nav.langGroup": "Choose language",
+        "nav.menuOpen": "Open menu",
+        "nav.menuClose": "Close menu",
+        "nav.cta": "Say hello",
+
+        "hero.eyebrow": "Student developer · Egypt",
+        "hero.title": "Hi, I'm <span class='text-dark-primary'>Mohamed</span> — a 15-year-old developer <span class='text-dark-on-surface-variant'>from Egypt.</span>",
+        "hero.sub": "I started programming at 12 and haven't stopped learning since. I speak Arabic and English, and I'm working toward becoming a senior software engineer.",
+        "hero.ctaStory": "Read my story",
+        "hero.ctaGoal": "See my goal",
+        "hero.photoAlt": "Mohamed Lotfy in a gym mirror selfie",
+        "hero.photoBadge": "Coding since 12",
+        "hero.photoName": "Mohamed Lotfy",
+        "hero.photoMeta": "Egypt · Age 15",
+
+        "stats.ageLabel": "Age",
+        "stats.ageSub": "years old",
+        "stats.startLabel": "Started at",
+        "stats.startSub": "years old",
+        "stats.learningLabel": "Learning for",
+        "stats.learningSub": "years and counting",
+        "stats.langLabel": "Languages",
+        "stats.langSub": "Arabic + English",
+
+        "about.eyebrow": "01 — About me",
+        "about.title": "Curious by nature. <span class='text-dark-on-surface-variant'>Serious about the craft.</span>",
+        "about.p1": "I'm Mohamed Lotfy, a 15-year-old from Egypt. I started learning programming at 12, and what began as curiosity became the thing I want to do with my life.",
+        "about.p2": "I learn in both Arabic and English, which lets me follow documentation, tutorials, and developers from around the world. My English is strong, and I'm always looking for ways to explain technical ideas more clearly.",
+        "about.p3": "This site is my corner of the internet — a place to share who I am, what I'm learning, and where I'm going next.",
+        "about.quote": "I'm proud of how far I've come. <span class='text-dark-primary'>Now I want to go further.</span>",
+        "about.quoteBy": "— Mohamed",
+        "about.glance": "At a glance",
+        "about.factLocation": "Based in",
+        "about.factLocationValue": "Egypt",
+        "about.factAge": "Age",
+        "about.factAgeValue": "15",
+        "about.factSince": "Coding since",
+        "about.factSinceValue": "Age 12",
+        "about.factLanguages": "Languages",
+        "about.factLanguagesValue": "Arabic · English",
+        "about.factGoal": "Next goal",
+        "about.factGoalValue": "Senior software engineer",
+
+        "skills.eyebrow": "02 — What I bring",
+        "skills.title": "A young developer with <span class='text-dark-primary'>real foundations.</span>",
+        "skills.intro": "I'm at the beginning of my journey, and I'm honest about that. These are the strengths I'm building every day.",
+        "skills.card1Title": "Programming fundamentals",
+        "skills.card1Body": "Learning how software works: logic, structure, debugging, and the patience to solve one problem at a time.",
+        "skills.card2Title": "English communication",
+        "skills.card2Body": "Comfortable reading, writing, and speaking in English — so I can learn from global resources and explain my work clearly.",
+        "skills.card2Link": "Read my story",
+        "skills.card3Title": "Growth mindset",
+        "skills.card3Body": "Every bug is feedback. I ask questions, compare solutions, and try to write better code than I did yesterday.",
+
+        "journey.eyebrow": "03 — My journey",
+        "journey.title": "From my first line at 12, <span class='text-dark-on-surface-variant'>to thinking like an engineer.</span>",
+        "journey.intro": "A short timeline of how I got here — and what I'm working on next.",
+        "journey.now": "Now",
+        "journey.2023Age": "Age 12",
+        "journey.2023Title": "The beginning",
+        "journey.2023Body": "Started learning programming. First experiments, first bugs, first small wins.",
+        "journey.2024Age": "Age 13",
+        "journey.2024Title": "Building the habit",
+        "journey.2024Body": "Kept learning consistently and got better at breaking big problems into small steps.",
+        "journey.2025Age": "Age 14",
+        "journey.2025Title": "Going deeper",
+        "journey.2025Body": "Focused on cleaner code and understanding the “why” behind each solution, not just the “how”.",
+        "journey.2026Age": "Age 15",
+        "journey.2026Title": "Still climbing",
+        "journey.2026Body": "Launched this bilingual site to share my story and set a higher bar for what comes next.",
+
+        "goals.eyebrow": "04 — The road ahead",
+        "goals.title": "My goal is simple to say, <span class='text-dark-primary'>and worth the work.</span>",
+        "goals.featureLabel": "Long-term goal",
+        "goals.featureTitle": "Senior software engineer",
+        "goals.featureBody": "Not a title I expect overnight — a direction I'm committed to. I want to build useful software, understand systems deeply, and keep growing with the industry.",
+        "goals.featureBadge": "The next chapter",
+        "goals.card1Title": "Keep learning",
+        "goals.card1Body": "Stay curious about fundamentals, new tools, and real projects.",
+        "goals.card2Title": "Think globally",
+        "goals.card2Body": "Use Arabic and English to work with people anywhere.",
+        "goals.card3Title": "Stay humble",
+        "goals.card3Body": "Be proud of today, and never finished improving.",
+
+        "contact.eyebrow": "05 — Contact",
+        "contact.title": "Want to say hello, share advice, <span class='text-dark-primary'>or build something together?</span>",
+        "contact.body": "I'm always happy to meet other developers, students, and mentors. Send a message in Arabic or English — I'd love to hear from you.",
+        "contact.emailBtn": "Send me an email",
+        "contact.topBtn": "Back to top",
+        "contact.note": "Based in Egypt · Open to learning and collaboration",
+
+        "footer.copy": "© 2026 Mohamed Lotfy · Student developer from Egypt",
+        "footer.email": "Email",
+        "footer.top": "Back to top"
+      },
+      ar: {
+        "meta.title": "محمد لطفي — مطور مصري عمره 15 سنة",
+        "meta.description": "الموقع الشخصي لمحمد لطفي، مطور عمره 15 سنة من مصر بدأ تعلم البرمجة وعمره 12 سنة وهدفه إنه يبقى مهندس برمجيات كبير.",
+        "meta.ogTitle": "محمد لطفي — مطور مصري عمره 15 سنة",
+        "meta.ogDescription": "بدأ تعلم البرمجة وعمره 12 سنة. بيتكلم عربي وإنجليزي. وهدفه إنه يبقى مهندس برمجيات كبير.",
+
+        "nav.skip": "تخطَّ إلى المحتوى",
+        "nav.aria": "التنقل الرئيسي",
+        "nav.mobileAria": "قائمة التنقل",
+        "nav.logo": "محمد لطفي — الرئيسية",
+        "nav.home": "الرئيسية",
+        "nav.about": "عني",
+        "nav.skills": "مهاراتي",
+        "nav.journey": "رحلتي",
+        "nav.goals": "هدفي",
+        "nav.contact": "تواصل",
+        "nav.langGroup": "اختر اللغة",
+        "nav.menuOpen": "افتح القائمة",
+        "nav.menuClose": "اقفل القائمة",
+        "nav.cta": "قول أهلاً",
+
+        "hero.eyebrow": "طالب مطوّر · مصر",
+        "hero.title": "أهلاً، أنا <span class='text-dark-primary'>محمد</span> — مطور عمره 15 سنة <span class='text-dark-on-surface-variant'>من مصر.</span>",
+        "hero.sub": "بدأت أتعلم البرمجة وعمري 12 سنة، ومن يومها ما وقفتش تعلّم. بتكلم عربي وإنجليزي، وهدفي إني أبقى مهندس برمجيات كبير.",
+        "hero.ctaStory": "اقرأ قصتي",
+        "hero.ctaGoal": "شوف هدفي",
+        "hero.photoAlt": "محمد لطفي في صورة سيلفي من الجيم",
+        "hero.photoBadge": "بتعلم برمجة من سن 12",
+        "hero.photoName": "محمد لطفي",
+        "hero.photoMeta": "مصر · 15 سنة",
+
+        "stats.ageLabel": "العمر",
+        "stats.ageSub": "سنة",
+        "stats.startLabel": "بدأت في",
+        "stats.startSub": "سنة",
+        "stats.learningLabel": "بتعلم من",
+        "stats.learningSub": "سنة ولسه",
+        "stats.langLabel": "اللغات",
+        "stats.langSub": "عربي + إنجليزي",
+
+        "about.eyebrow": "01 — عني",
+        "about.title": "فضولي بطبعي. <span class='text-dark-on-surface-variant'>ومهتم جدًا بالشغل اللي بحبه.</span>",
+        "about.p1": "أنا محمد لطفي، عندي 15 سنة من مصر. بدأت أتعلم البرمجة وعمري 12 سنة، والفضول ده ما بقاش مجرد هواية — بقى الحاجة اللي عايز أعملها في حياتي.",
+        "about.p2": "بتعلم بالعربي والإنجليزي، وده بيخليني أقدر أتابع التوثيق والشروحات والمطورين من كل حتة في العالم. إنجليزيتي كويسة، ودايمًا بحاول أشرح الأفكار التقنية بشكل أوضح.",
+        "about.p3": "الموقع ده هو ركني على الإنترنت — مكان أشارك فيه مين أنا، وبتعلم إيه، ورايح فين بعد كده.",
+        "about.quote": "أنا مبسوط إني وصلت للمستوى ده. <span class='text-dark-primary'>ودلوقتي عايز أوصل لأبعد منه.</span>",
+        "about.quoteBy": "— محمد",
+        "about.glance": "نظرة سريعة",
+        "about.factLocation": "مكاني",
+        "about.factLocationValue": "مصر",
+        "about.factAge": "العمر",
+        "about.factAgeValue": "15",
+        "about.factSince": "بدأت البرمجة",
+        "about.factSinceValue": "وعمري 12",
+        "about.factLanguages": "اللغات",
+        "about.factLanguagesValue": "عربي · إنجليزي",
+        "about.factGoal": "الهدف الجاي",
+        "about.factGoalValue": "مهندس برمجيات كبير",
+
+        "skills.eyebrow": "02 — اللي بقدمه",
+        "skills.title": "مطور صغير في السن، <span class='text-dark-primary'>بأساسيات حقيقية.</span>",
+        "skills.intro": "أنا في بداية رحلتي، وصريح مع نفسي في ده. دي المهارات اللي ببنيها كل يوم.",
+        "skills.card1Title": "أساسيات البرمجة",
+        "skills.card1Body": "بتعلم إزاي البرمجيات شغالة: المنطق، التنظيم، إصلاح الأخطاء، والصبر إني أحل مشكلة واحدة كل مرة.",
+        "skills.card2Title": "التواصل بالإنجليزية",
+        "skills.card2Body": "مرتاح في القراءة والكتابة والكلام بالإنجليزي — عشان أقدر أتعلم من مصادر عالمية وأشرح شغلي بوضوح.",
+        "skills.card2Link": "اقرأ قصتي",
+        "skills.card3Title": "عقلية التطور",
+        "skills.card3Body": "كل خطأ هو ملاحظة بتعلمني. بسأل، بقارن حلول، وبحاول أكتب كود أحسن من اللي كتبته امبارح.",
+
+        "journey.eyebrow": "03 — رحلتي",
+        "journey.title": "من أول سطر كود وعمري 12، <span class='text-dark-on-surface-variant'>لإني أفكر زي مهندس.</span>",
+        "journey.intro": "خط زمني قصير إزاي وصلت هنا — وبشتغل على إيه بعد كده.",
+        "journey.now": "دلوقتي",
+        "journey.2023Age": "سن 12",
+        "journey.2023Title": "البداية",
+        "journey.2023Body": "بدأت أتعلم البرمجة. أول تجارب، أول أخطاء، وأول انتصارات صغيرة.",
+        "journey.2024Age": "سن 13",
+        "journey.2024Title": "بناء العادة",
+        "journey.2024Body": "كملت التعلّم بانتظام، واتعلمت إزاي أقسم المشاكل الكبيرة لخطوات صغيرة.",
+        "journey.2025Age": "سن 14",
+        "journey.2025Title": "التعمق",
+        "journey.2025Body": "ركّزت على كود أنضف وفهم «ليه» ورا كل حل، مش بس «إزاي».",
+        "journey.2026Age": "سن 15",
+        "journey.2026Title": "لسه باصعد",
+        "journey.2026Body": "عملت الموقع ده بالعربي والإنجليزي عشان أحكي قصتي وأحدد هدف أكبر للي جاي.",
+
+        "goals.eyebrow": "04 — الطريق لقدام",
+        "goals.title": "هدفي بسيط في الكلام، <span class='text-dark-primary'>ومستاهل الشغل.</span>",
+        "goals.featureLabel": "الهدف بعيد المدى",
+        "goals.featureTitle": "مهندس برمجيات كبير",
+        "goals.featureBody": "ده مش لقب متوقع بين يوم وليلة — ده اتجاه ملتزم بيه. عايز أبني برمجيات مفيدة، أفهم الأنظمة بعمق، وأكمل تطوّر مع المجال.",
+        "goals.featureBadge": "الفصل الجاي",
+        "goals.card1Title": "أكمل تعلّم",
+        "goals.card1Body": "أحافظ على فضولي ناحية الأساسيات والأدوات الجديدة والمشاريع الحقيقية.",
+        "goals.card2Title": "أفكر بشكل عالمي",
+        "goals.card2Body": "أستخدم العربي والإنجليزي عشان أشتغل مع أي حد في أي مكان.",
+        "goals.card3Title": "أبقى متواضع",
+        "goals.card3Body": "أكون فخور بالنهاردة، وعمر ما أحس إني خلصت تطوير.",
+
+        "contact.eyebrow": "05 — تواصل",
+        "contact.title": "عايز تقول أهلاً، تشاركني نصيحة، <span class='text-dark-primary'>أو نبني حاجة سوا؟</span>",
+        "contact.body": "دايمًا مبسوط إني أتعرف على مطورين وتلاميذ وناس عندها خبرة. ابعتلي رسالة بالعربي أو بالإنجليزي — هكون سعيد أسمع منك.",
+        "contact.emailBtn": "ابعتلي إيميل",
+        "contact.topBtn": "ارجع لفوق",
+        "contact.note": "من مصر · منفتح على التعلّم والتعاون",
+
+        "footer.copy": "© 2026 محمد لطفي · مطور طالب من مصر",
+        "footer.email": "إيميل",
+        "footer.top": "ارجع لفوق"
+      }
+    };
+    let currentLang = "en";
+
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    const menuIcon = document.getElementById("menuIcon");
+    const menuLabel = document.getElementById("menuLabel");
+
+    function updateMenuLabel() {
+      if (!menuBtn || !menuLabel || !menuIcon) return;
+      const open = menuBtn.getAttribute("aria-expanded") === "true";
+      const key = open ? "nav.menuClose" : "nav.menuOpen";
+      menuLabel.setAttribute("data-i18n", key);
+      menuLabel.textContent = I18N[currentLang][key];
+      menuIcon.textContent = open ? "close" : "menu";
+    }
+
+    function setMenuState(open) {
+      if (!menuBtn || !mobileMenu) return;
+      menuBtn.setAttribute("aria-expanded", String(open));
+      mobileMenu.classList.toggle("hidden", !open);
+      updateMenuLabel();
+    }
+
+    function applyLanguage(lang) {
+      const dict = I18N[lang];
+      if (!dict) return;
+
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      document.title = dict["meta.title"];
+
+      document.querySelectorAll("[data-i18n]").forEach(function (el) {
+        const key = el.getAttribute("data-i18n");
+        const value = dict[key];
+        if (typeof value !== "string") return;
+        if (el.hasAttribute("data-i18n-html")) el.innerHTML = value;
+        else el.textContent = value;
+      });
+
+      document.querySelectorAll("[data-i18n-attr]").forEach(function (el) {
+        el.getAttribute("data-i18n-attr").split(";").forEach(function (pair) {
+          const splitAt = pair.indexOf(":");
+          if (splitAt === -1) return;
+          const attr = pair.slice(0, splitAt).trim();
+          const key = pair.slice(splitAt + 1).trim();
+          if (dict[key] != null) el.setAttribute(attr, dict[key]);
+        });
+      });
+
+      document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
+        const active = btn.getAttribute("data-lang-btn") === lang;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+
+      try { localStorage.setItem("ml-lang", lang); } catch (error) { /* storage may be unavailable */ }
+      updateMenuLabel();
+    }
+
+    document.querySelectorAll("[data-lang-btn]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyLanguage(btn.getAttribute("data-lang-btn"));
+      });
+    });
+
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener("click", function () {
+        setMenuState(menuBtn.getAttribute("aria-expanded") !== "true");
+      });
+
+      mobileMenu.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () { setMenuState(false); });
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setMenuState(false);
+      });
+
+      const desktopQuery = window.matchMedia("(min-width: 1024px)");
+      const handleDesktop = function (event) { if (event.matches) setMenuState(false); };
+      if (desktopQuery.addEventListener) desktopQuery.addEventListener("change", handleDesktop);
+      else if (desktopQuery.addListener) desktopQuery.addListener(handleDesktop);
+    }
+
+    const navLinks = Array.prototype.slice.call(document.querySelectorAll("[data-nav-link]"));
+    const navSections = Array.prototype.slice.call(document.querySelectorAll("main section[id]"));
+
+    if ("IntersectionObserver" in window && navSections.length) {
+      const navObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          const target = "#" + entry.target.id;
+          navLinks.forEach(function (link) {
+            if (link.getAttribute("href") === target) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+          });
+        });
+      }, { rootMargin: "-35% 0px -55% 0px", threshold: 0 });
+
+      navSections.forEach(function (section) { navObserver.observe(section); });
+    }
+
+    const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const revealElements = Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+
+    if (!reduceMotion && "IntersectionObserver" in window) {
+      try {
+        const revealObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach(function (el) {
+          el.classList.add("will-reveal");
+          revealObserver.observe(el);
+        });
+      } catch (error) {
+        revealElements.forEach(function (el) { el.classList.add("is-visible"); });
+      }
+    }
+
+    let savedLang = null;
+    try { savedLang = localStorage.getItem("ml-lang"); } catch (error) { /* storage may be unavailable */ }
+
+    const browserLang = (navigator.language || "en").toLowerCase();
+    const initialLang = savedLang === "ar" || savedLang === "en"
+      ? savedLang
+      : (browserLang.indexOf("ar") === 0 ? "ar" : "en");
+
+    applyLanguage(initialLang);
+  })();
+</script>
+
+
+
+
+</body>
+</html>
