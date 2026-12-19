@@ -16,14 +16,14 @@ Open `index.html` locally, or publish the repository with GitHub Pages:
 
 - Full Arabic / English switch with RTL layout, Arabic typography, and saved preference.
 - Responsive layout for mobile, tablet, and desktop.
-- Hero portrait (`me1.png`), about, skills, journey, goals, and contact sections.
+- Hero emblem (`me2.png`), about, skills, journey, goals, and contact sections.
 - Accessible focus states, reduced-motion support, and 100 Lighthouse accessibility score.
 - SEO-friendly description, Open Graph tags, and `robots.txt`.
 
 ## Files
 
 - `index.html` — the complete website.
-- `me1.png` — profile photo used in the hero.
+- `me2.png` — profile emblem used in the hero.
 - `robots.txt` — crawler rules.
 - `voltgrid_design_system.md` — design reference.
 
